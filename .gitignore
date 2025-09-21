@@ -1,0 +1,4 @@
+# idea ignore
+.idea/
+!/.idea/icon.svg
+!/.idea/vcs.xml
