@@ -1,6 +1,8 @@
 #!/usr/bin/env zsh
 
 launchctl setenv IDEA_VM_OPTIONS /path/to/your/idea.vmoptions
+# Node runs out of memory when IDEA is open
+launchctl setenv NODE_OPTIONS "--max-old-space-size=8192"
 
 #launchctl setenv CLION_VM_OPTIONS /path/to/your/clion.vmoptions
 #launchctl setenv PHPSTORM_VM_OPTIONS /path/to/your/phpstorm.vmoptions
